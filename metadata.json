@@ -1,0 +1,6 @@
+{
+  "name": "Daily Task Manager",
+  "description": "Daily Task Manager productivity dashboard featuring team discussions, project tracking, recent contracts, work activity analytics, profile completion, calendar, and activity graph.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
